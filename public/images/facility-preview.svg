@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" fill="#090F1D"/>
+  <rect x="44" y="36" width="712" height="408" rx="16" fill="#0D1528" stroke="#334155" stroke-opacity="0.7"/>
+  <text x="72" y="68" fill="#60A5FA" font-family="monospace" font-size="13">FACILITY MANAGEMENT SYSTEM · JAVA SWING + JDBC + ORACLE</text>
+
+  <!-- Desktop UI Frame -->
+  <rect x="68" y="96" width="420" height="320" rx="10" fill="#070B14" stroke="#1E293B"/>
+  <rect x="68" y="96" width="420" height="38" rx="10" fill="#131C31"/>
+  <text x="86" y="120" fill="#E2E8F0" font-family="sans-serif" font-size="13" font-weight="600">Java Swing Desktop Client</text>
+  <rect x="86" y="154" width="180" height="28" rx="6" fill="#111A2E" stroke="#334155"/>
+  <rect x="282" y="154" width="188" height="28" rx="6" fill="#111A2E" stroke="#334155"/>
+  <rect x="86" y="198" width="384" height="140" rx="8" fill="#0B1120" stroke="#1E293B"/>
+  <line x1="86" y1="232" x2="470" y2="232" stroke="#1E293B"/>
+  <line x1="86" y1="266" x2="470" y2="266" stroke="#1E293B"/>
+  <line x1="86" y1="300" x2="470" y2="300" stroke="#1E293B"/>
+  <rect x="86" y="354" width="120" height="36" rx="8" fill="#2563EB"/>
+  <text x="116" y="377" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="600">Commit</text>
+
+  <!-- JDBC & Oracle Panel -->
+  <rect x="512" y="96" width="220" height="320" rx="10" fill="#070B14" stroke="#1E293B"/>
+  <text x="532" y="126" fill="#A78BFA" font-family="monospace" font-size="12">DATABASE LAYER</text>
+  <rect x="534" y="156" width="176" height="64" rx="8" fill="#131C31" stroke="#3B82F6" stroke-opacity="0.45"/>
+  <text x="556" y="185" fill="#F1F5F9" font-family="sans-serif" font-size="14" font-weight="600">JDBC Driver</text>
+  <text x="556" y="205" fill="#94A3B8" font-family="monospace" font-size="11">PreparedStatements</text>
+  <path d="M622 220V264" stroke="#60A5FA" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="534" y="264" width="176" height="84" rx="8" fill="#131C31" stroke="#8B5CF6" stroke-opacity="0.45"/>
+  <text x="556" y="295" fill="#F1F5F9" font-family="sans-serif" font-size="14" font-weight="600">Oracle RDBMS</text>
+  <text x="556" y="317" fill="#94A3B8" font-family="monospace" font-size="11">Relational Tables</text>
+  <text x="556" y="335" fill="#60A5FA" font-family="monospace" font-size="11">CRUD &amp; Integrity</text>
+</svg>
